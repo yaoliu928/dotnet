@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "mmrYW/Lzuus=",
+  "success": true,
+  "projectFilePath": "/Users/al/Documents/BCE-Enage/CODE/playground/imooc-csharp/chapter06/dependency-injection/DI/DI.csproj",
+  "expectedPackageFiles": [
+    "/Users/al/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.10/microsoft.extensions.dependencyinjection.10.0.10.nupkg.sha512",
+    "/Users/al/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.10/microsoft.extensions.dependencyinjection.abstractions.10.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
